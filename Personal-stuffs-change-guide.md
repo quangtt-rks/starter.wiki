@@ -1,0 +1,1 @@
+A place to collect ideas for apps
